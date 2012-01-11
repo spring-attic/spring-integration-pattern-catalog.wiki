@@ -1,0 +1,1 @@
+Welcome to the spring-integration-pattern-catalog wiki!

@@ -48,7 +48,7 @@ Spring Integration from the Original Enterprise Integration Pattern Perspective
 [[http://eaipatterns.com/img/CorrelationIdentifierIcon.gif]]                  | Correlation Identifier
 [[http://eaipatterns.com/img/MessageSequenceIcon.gif]]                        | Message Sequence
 [[http://eaipatterns.com/img/MessageExpirationIcon.gif]]                      | Message Expiration
-                                                                              | Format Indicator
+N.A.                                                                          | Format Indicator
 
 ## Message Routing
 
@@ -62,7 +62,7 @@ Spring Integration from the Original Enterprise Integration Pattern Perspective
 [[http://eaipatterns.com/img/AggregatorIcon.gif]]                             | Aggregator
 [[http://eaipatterns.com/img/ResequencerIcon.gif]]                            | Resequencer
 [[http://eaipatterns.com/img/DistributionAggregateIcon.gif]]                  | Composed Message Processor
-                                                                              | Scatter-Gather
+N.A.                                                                          | Scatter-Gather
 [[http://eaipatterns.com/img/RoutingTableIcon.gif]]                           | Routing Slip
 [[http://eaipatterns.com/img/ProcessManagerIcon.gif]]                         | Process Manager
 [[http://eaipatterns.com/img/MessageBrokerIcon.gif]]                          | Message Broker
@@ -76,14 +76,14 @@ Spring Integration from the Original Enterprise Integration Pattern Perspective
 [[http://eaipatterns.com/img/ContentFilterIcon.gif]]                          | Content Filter
 [[http://eaipatterns.com/img/StoreInLibraryIcon.gif]]                         | Claim Check
 [[http://eaipatterns.com/img/NormalizerIcon.gif]]                             | Normalizer
-                              | Canonical Data Model
+N.A.                                                                          | Canonical Data Model
 
 ## Messaging Endpoints
 
  Original EIP Representation                                                  | Pattern Name                |Equivalent in Spring Integration                               
 ------------------------------------------------------------------------------|-----------------------------|--------------------------------
 [[http://eaipatterns.com/img/MessagingGatewayIcon.gif]]                       | Messaging Gateway
-                                                                              | Messaging Mapper
+N.A.                                                                          | Messaging Mapper
 [[http://eaipatterns.com/img/TransactionalClientIcon.gif]]                    | Transactional Client
 [[http://eaipatterns.com/img/PollingConsumerIcon.gif]]                        | Polling Consumer
 [[http://eaipatterns.com/img/EventDrivenConsumerIcon.gif]]                    | Event-Driven Consumer
@@ -91,7 +91,7 @@ Spring Integration from the Original Enterprise Integration Pattern Perspective
 [[http://eaipatterns.com/img/MessageDispatcherIcon.gif]]                      | Message Dispatcher
 [[http://eaipatterns.com/img/MessageSelectorIcon.gif]]                        | Selective Consumer
 [[http://eaipatterns.com/img/DurableSubscriptionIcon.gif]]                    | Durable Subscriber
-                                                                              | Idempotent Receiver
+N.A.                                                                          | Idempotent Receiver
 [[http://eaipatterns.com/img/MessagingAdapterIcon.gif]]                       | Service Activator
 
 							
@@ -102,7 +102,7 @@ Spring Integration from the Original Enterprise Integration Pattern Perspective
 [[http://eaipatterns.com/img/ControlBusIcon.gif]]                             | Control Bus
 [[http://eaipatterns.com/img/DetourIcon.gif]]                                 | Detour
 [[http://eaipatterns.com/img/WireTapIcon.gif]]                                | Wire Tap
-                                                                              | Message History
+N.A.                                                                          | Message History
 [[http://eaipatterns.com/img/MessageStoreIcon.gif]]                           | Message Store
 [[http://eaipatterns.com/img/SmartProxyIcon.gif]]                             | Smart Proxy
 [[http://eaipatterns.com/img/TestMessageIcon.gif]]                            | Test Message

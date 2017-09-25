@@ -1,4 +1,4 @@
-                            | 
+Representation                            | Pattern Name
 ----------------------------|--------------
 [[/image/aggregator.png]]  | [[Aggregator|/eip-catalog/eip-aggregator]]  
 [[/image/channel.png]]     | Channel
